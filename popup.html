@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusPulse</title>
+  <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <section class="hero-card">
+      <p class="eyebrow">FocusPulse</p>
+      <h1>Today at a glance</h1>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span>Total</span>
+          <strong id="totalTime">0m</strong>
+        </article>
+        <article class="stat-card">
+          <span>Productive</span>
+          <strong id="productiveTime">0m</strong>
+        </article>
+        <article class="stat-card accent">
+          <span>Score</span>
+          <strong id="productivityScore">0%</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Top sites</h2>
+        <button id="syncNowBtn" class="ghost-button">Sync</button>
+      </div>
+      <div id="topSites" class="list-stack"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Settings</h2>
+        <button id="openDashboardBtn" class="primary-button">Dashboard</button>
+      </div>
+
+      <label class="field">
+        <span>User ID</span>
+        <input id="userId" type="text" placeholder="demo-user">
+      </label>
+
+      <label class="field">
+        <span>API base URL</span>
+        <input id="apiBaseUrl" type="url" placeholder="http://localhost:5000">
+      </label>
+
+      <label class="field">
+        <span>Dashboard URL</span>
+        <input id="dashboardUrl" type="url" placeholder="http://localhost:5173">
+      </label>
+
+      <label class="field">
+        <span>Blocked websites</span>
+        <textarea id="blockedSites" rows="3" placeholder="facebook.com, instagram.com"></textarea>
+      </label>
+
+      <label class="toggle-row">
+        <span>Sync to backend</span>
+        <input id="syncEnabled" type="checkbox">
+      </label>
+
+      <button id="saveSettingsBtn" class="primary-button wide-button">Save settings</button>
+      <p id="statusMessage" class="status-message"></p>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
